@@ -3,14 +3,12 @@ class Movie {
   final String title;
   final String thumbnail;
   final double rating;
-  final List<String> genres;
 
   Movie({
     required this.id,
     required this.title,
     required this.thumbnail,
     required this.rating,
-    required this.genres,
   });
 
   factory Movie.fromJson(Map<String, dynamic> json) {
@@ -19,7 +17,6 @@ class Movie {
       title: json['title'],
       thumbnail: json['thumbnail'],
       rating: json['rating'].toDouble(),
-      genres: List<String>.from(json['genres']),
     );
   }
 }
@@ -34,7 +31,6 @@ class MovieDetail extends Movie {
     required String title,
     required String thumbnail,
     required double rating,
-    required List<String> genres,
     required this.sypnosis,
     required this.fullDescription,
     required this.casts,
@@ -43,7 +39,6 @@ class MovieDetail extends Movie {
           title: title,
           thumbnail: thumbnail,
           rating: rating,
-          genres: genres,
         );
 
   factory MovieDetail.fromJson(Map<String, dynamic> json) {
@@ -52,7 +47,6 @@ class MovieDetail extends Movie {
       title: json['title'],
       thumbnail: json['thumbnail'],
       rating: json['review_rating'].toDouble(),
-      genres: List<String>.from(json['genres']),
       sypnosis: json['sypnosis'],
       fullDescription: json['full_description'],
       casts: (json['casts'] as List)

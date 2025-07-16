@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import '../models/movie.dart';
 
 class MovieListScreen extends StatefulWidget {
   const MovieListScreen({Key? key}) : super(key: key);
@@ -39,12 +38,8 @@ class _MovieListScreenState extends State<MovieListScreen> {
   }
 
   Widget _buildBody() {
-    return ListView.builder(
-      itemCount: _sampleMovies.length,
-      itemBuilder: (context, index) {
-        final movie = _sampleMovies[index];
-        return _buildMovieItem(movie['title']!);
-      },
+    return Column(
+      children: _sampleMovies.map((movie) => _buildMovieItem(movie['title']!)).toList(),
     );
   }
   
