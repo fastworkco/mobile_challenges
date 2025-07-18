@@ -10,7 +10,7 @@ This 1-hour session is designed to observe your approach to:
 * **Communication:** How effectively you verbalize your thought process and collaborate.
 * **Code Quality:** Your ability to write clean, maintainable, and efficient Flutter code.
 * **Decision Making:** Your rationale for choosing specific solutions and patterns.
-* **Adaptability:** How you handle unexpected issues or new requirements under time pressure.
+* **Adaptability:** How you handle unexpected issues time pressure.
 * **Documentation Review:** Your inclination to seek out and review documentation/API specs.
 * **Testing:** How you verify the correctness of your changes.
 
@@ -61,10 +61,9 @@ The following challenges are designed to be completed within the 1-hour session.
 ### Requirements
 - Apply any State Management of your choices (e.g., Provider, Riverpod, BLoC/Cubit, GetX, etc.)
 - Integrate Movie List Screen with `/movies` endpoint to show both title and thumbnail.
-- Implement a favorite toggle for movie list items. This should persist locally and be loaded when the app starts.
 - Create a Movie Detail Screen with `/movies/{id}` endpoint. The minimum requirement is to display **title**, **thumbnail**, **sypnosis**, and **review\_rating**
 ### Bonus
+- Implement a favorite toggle for movie list items. This should persist locally and be loaded when the app starts
 - In Movie List screen implement search movie with `title` feature.
-- In Movie Detail Screen, Create a list of Casts which show the name and role of cast.
 ---
 
